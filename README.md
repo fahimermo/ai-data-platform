@@ -7,7 +7,6 @@
 ![dbt](https://img.shields.io/badge/dbt-1.8-FF694B?logo=dbt&logoColor=white)
 ![Feast](https://img.shields.io/badge/Feast-0.40-1EAEDB)
 ![Docker](https://img.shields.io/badge/Docker-compose-2496ED?logo=docker&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 End-to-end **AI Data Engineering** platform: ingests unstructured docs (PDF/logs) via **batch + Kafka streaming** → processes with PySpark (Medallion: Bronze/Silver/Gold) → generates embeddings → indexes in a vector DB → serves **RAG** queries. Features served via **Feast**. Orchestrated with **Airflow**, transformed with **dbt**, containerized with **Docker**.
 
